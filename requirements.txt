@@ -1,0 +1,60 @@
+# FastAPI 相关
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# 数据库相关
+sqlalchemy==2.0.23
+pymysql==1.1.0
+aiomysql==0.2.0
+alembic==1.12.1
+databases[mysql]==0.8.0
+
+# 认证与安全
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+cryptography==41.0.7
+
+# 数据处理与验证
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dateutil==2.8.2
+
+# 异步任务处理
+celery==5.3.4
+redis==5.0.1
+flower==2.0.1
+
+# 缓存
+redis==5.0.1
+aioredis==2.0.1
+
+# 配置管理
+python-dotenv==1.0.0
+
+# 邮件服务 (可选，用于通知)
+aiosmtplib==2.0.0
+email-validator==2.0.0
+
+# 微信小程序集成
+requests==2.31.0
+httpx==0.25.2
+
+# 测试相关
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+pytest-cov==4.1.0
+
+# 其他工具
+croniter==2.0.1  # 用于解析cron表达式
+pyjwt==2.8.0
+python-magic==0.4.27
+loguru==0.7.2
+
+# 开发工具 (可选)
+ipython==8.17.2
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.0
